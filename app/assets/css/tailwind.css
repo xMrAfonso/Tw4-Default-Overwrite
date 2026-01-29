@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+@theme {
+    --default-font-family: "Rubik Storm";
+    --font-custom: "Comic Sans MS";
+}
